@@ -1,10 +1,17 @@
 /*
-  Übung "Drachenatem"
+  Übung "Drachenatem – Jetzt wird gerechnet!"
 */
 
-var portionsmenge;
-portionsmenge = 4;
-alert(portionsmenge);
+var portionsMenge = 4;
+//alert(portionsMenge);
+
+var zutatenMenge = 200;
+var berechneteMenge = zutatenMenge * portionsMenge;
+
+console.log("Anzahl Portionen: " + portionsMenge);
+console.log("Zutatenmenge: " + zutatenMenge + " ml");
+console.log("Berechnete Portionsmenge: " + berechneteMenge + " ml");
+
 
 /*
 const ingredients = [

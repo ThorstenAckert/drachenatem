@@ -1,5 +1,5 @@
 <!--
-  Übung "Drachenatem"
+  Übung "Drachenatem – Jetzt wird gerechnet!"
 -->
 
 <!DOCTYPE html>
@@ -25,10 +25,20 @@
     </div>
 
     <div class="receipt-body">
+
+      <!-- ALT -->
+      <!--
       <div class="receipt-servings">
         <label for="portionsmenge">Portionen:</label>
         <input id="portionsmenge" type="number" min="1" max="10" step="1" value="1">
       </div>
+      -->
+      <!-- NEU/BESSER LAUT DBE (Marie) -->
+      <form id="portionForm" class="receipt-servings">
+        <label for="portionsmenge">Portionen:</label>
+        <input id="portionsmenge" type="number" min="1" max="10" value="1">
+        <button type="submit">Berechnen</button>
+      </form>
 
       <div class="receipt-data">
         <section class="receipt-ingredients">
