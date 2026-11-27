@@ -1,0 +1,183 @@
+/*
+  Übung "Drachenatem"
+*/
+
+/* Colors from Style-Guide */
+:root {
+  /* Colors Text */
+    --zz_red: #ea4b2f;
+    --zz_white: #ffffff;
+    --zz_grey: #ced4da;
+    --zz_darkgrey: #252525;
+  /* Colors Regular */
+    --zz_lightred: #ff6b35;
+    --zz_lightbeige:  #fffaec;
+    --zz_beige: #f9f2de;
+    --zz_green: #aadcb0;
+    --zz_lightgreen: #d7f8db;
+    --zz_shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Resets */
+html, body {
+  font-family: Arial, sans-serif;
+  padding: 0;
+  margin: 0;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h2, h3 {
+  margin: 0;
+}
+
+
+/* Body */
+body {
+  min-height: 100vh;
+  padding: 0 100px;
+  background: var(--zz_lightbeige);
+}
+
+.top-cont {
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+.top-cont h1 {
+  color: var(--zz_red);
+  font-size: 40px;
+}
+
+.top-cont p {
+  margin: 15px 15px 15px 15px;
+  padding-top: 10px;
+  border-top: 5px solid var(--zz_green);
+  font-size: 20px;
+}
+
+/* Container with data */
+.receipt-cont {
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: var(--zz_shadow);
+}
+
+.receipt-head {
+  padding: 15px 15px 5px 15px;
+  background: var(--zz_lightred);
+}
+
+.receipt-head h2 {
+  color: var(--zz_white);
+  text-align: center;
+  font-size: 25px;
+}
+
+.receipt-head p {
+  padding: 20px 20px;
+  border-radius: 10px;
+  background: var(--zz_lightbeige);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.receipt-body {
+  padding: 20px 10px 20px;
+  background: var(--zz_white);;
+}
+
+.receipt-servings {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 40px;;
+}
+
+.receipt-servings label {
+  padding: 10px 10px;
+  border-radius: 6px;
+  background: var(--zz_lightgreen);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.receipt-servings input {
+  width: 35px;
+  padding: 5px 5px;
+  border: 2px dotted var(--zz_red);
+  font-size: 14px;
+}
+
+.receipt-data {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 40px;
+}
+
+.receipt-ingredients {
+  padding: 20px 15px 15px;
+  border-radius: 10px;
+  background: var(--zz_lightbeige);
+  box-shadow: var(--zz_shadow);
+}
+
+.receipt-ingredients h3 {
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 3px solid var(--zz_green);
+  font-size: 18px;
+}
+
+.receipt-ingredients table {
+  width: 100%;
+}
+
+.receipt-ingredients table td {
+  border-bottom: 2px dotted var(--zz_green);
+  text-align: right;
+}
+
+.receipt-ingredients table .tdli {
+  text-align: left;
+}
+
+.receipt-ingredients table .tdre {
+  text-align: right;
+}
+
+.receipt-instructions h3 {
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 3px solid var(--zz_green);
+  font-size: 20px;
+}
+
+.receipt-instructions ol {
+  padding-left: 0;
+}
+
+.receipt-instructions li {
+  margin: 0 0 15px 0;
+  padding: 10px 10px 10px 10px;
+  border-left: 5px solid var(--zz_green);
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* Bei kleiner 800px: row->column */
+@media(max-width: 800px) {
+  .receipt-data {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*################################################################################ */
+/* INFO: 
+    margin/padding/...:
+      1 Wert  margin: 10px;	                Alle vier Seiten haben 10px Abstand.
+      2 Werte	margin: 10px 20px;	          Oben & Unten: 10px; Rechts & Links: 20px
+      3 Werte	margin: 10px 20px 30px;	      Oben: 10px; Rechts & Links: 20px; Unten: 30px
+      4 Werte	margin: 10px 20px 30px 40px;	Oben: 10px; Rechts: 20px; Unten: 30px; Links: 40px
+*/
