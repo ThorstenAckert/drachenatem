@@ -1,17 +1,20 @@
 /*
-  Übung "Drachenatem – Jetzt wird gerechnet!"
+  Übung "Drachenatem - Die Prüfung!"
 */
 
-var portionsMenge = 4;
-//alert(portionsMenge);
-
+var portionsAnzahl = prompt("Bitte geben Sie die gewünschte Anzahl der Portionen ein:", "4");
 var zutatenMenge = 200;
-var berechneteMenge = zutatenMenge * portionsMenge;
 
-console.log("Anzahl Portionen: " + portionsMenge);
-console.log("Zutatenmenge: " + zutatenMenge + " ml");
-console.log("Berechnete Portionsmenge: " + berechneteMenge + " ml");
-
+if (portionsAnzahl === null || portionsAnzahl === "" || isNaN(portionsAnzahl) || portionsAnzahl <= 0) {
+  alert("Sie haben eine falsche Portionsanzahl eingegeben.");
+  //throw new Error("Ungültige Eingabe für die Portionsmenge.");
+} else {
+  portionsAnzahl = parseInt(portionsAnzahl);
+  var berechneteMenge = portionsAnzahl * zutatenMenge;
+  console.log("Portionsanzahl: " + portionsAnzahl);
+  console.log("Zutatenmenge: " + zutatenMenge + " gr");
+  console.log("Berechnete Portionsmenge: " + berechneteMenge + " gr");
+}
 
 /*
 const ingredients = [
