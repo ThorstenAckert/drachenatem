@@ -7,7 +7,7 @@ var zutatenMenge = 200;
 
 if (portionsAnzahl === null || portionsAnzahl === "" || isNaN(portionsAnzahl) || portionsAnzahl <= 0) {
   alert("Sie haben eine falsche Portionsanzahl eingegeben.");
-  //throw new Error("Ungültige Eingabe für die Portionsmenge.");
+  //throw new Error("Ungültige Eingabe für die Portionsanzahl.");
 } else {
   portionsAnzahl = parseInt(portionsAnzahl);
   var berechneteMenge = portionsAnzahl * zutatenMenge;
